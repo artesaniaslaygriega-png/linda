@@ -1,0 +1,87 @@
+/* Reset y estilos básicos */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff8f8;
+  color: #333;
+}
+
+header {
+  background: #e9b7c3;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background: #f9c1d0;
+  padding: 10px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e91e63;
+}
+
+nav a.active {
+  color: #e91e63;
+  font-weight: bold;
+  border-bottom: 2px solid #e91e63;
+}
+
+section {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.servicios {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background: #ffe4e1;
+  padding: 20px;
+  border-radius: 15px;
+  width: 220px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.collage {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.collage img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+footer {
+  background: #f9c1d0;
+  text-align: center;
+  padding: 15px 0;
+}

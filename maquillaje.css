@@ -1,0 +1,65 @@
+/* Estilos exclusivos para la página maquillaje.html */
+
+#maquillaje {
+  padding: 20px;
+  text-align: center;
+}
+
+#maquillaje h2 {
+  color: #b84d6d;
+  margin-bottom: 20px;
+}
+
+/* Cada card con imagen izquierda y texto a la derecha */
+#maquillaje .card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 20px auto;
+  max-width: 800px;
+  background: #fff8f8;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#maquillaje .card img {
+  width: 220px;
+  height: auto;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+#maquillaje .card .texto {
+  text-align: left;
+}
+
+#maquillaje .card h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.3em;
+  color: #b84d6d;
+}
+
+#maquillaje .card p {
+  margin: 0;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Adaptación responsive */
+@media (max-width: 768px) {
+  #maquillaje .card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #maquillaje .card img {
+    margin: 0 0 15px 0;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  #maquillaje .card .texto {
+    text-align: center;
+  }
+}

@@ -1,0 +1,44 @@
+/* Contenedor tipo split solo para esta página */
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #ffe4e1;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-item img {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.service-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.service-text {
+  text-align: left;
+}
+
+/* Responsivo para móviles */
+@media (max-width: 768px) {
+  .service-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-text {
+    text-align: center;
+  }
+
+  .service-item img {
+    width: 100%;
+    height: auto;
+  }
+}

@@ -1,0 +1,65 @@
+/* Estilos exclusivos para la página faciales.html */
+
+#faciales {
+  padding: 20px;
+  text-align: center;
+}
+
+#faciales h2 {
+  color: #c26b84;
+  margin-bottom: 20px;
+}
+
+/* Tarjetas con imagen izquierda y texto derecha */
+#faciales .card {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 20px auto;
+  max-width: 800px;
+  background: #fff8f8;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#faciales .card img {
+  width: 220px;
+  height: auto;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+#faciales .card .texto {
+  text-align: left;
+}
+
+#faciales .card h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.3em;
+  color: #c26b84;
+}
+
+#faciales .card p {
+  margin: 0;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Adaptable a pantallas pequeñas */
+@media (max-width: 768px) {
+  #faciales .card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #faciales .card img {
+    margin: 0 0 15px 0;
+    width: 100%;
+    max-width: 300px;
+  }
+
+  #faciales .card .texto {
+    text-align: center;
+  }
+}
